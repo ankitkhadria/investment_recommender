@@ -1,0 +1,353 @@
+<svg width="1040pt" height="1135pt" viewBox="0.00 0.00 1040.00 1135.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1131)">
+<polygon fill="#333537" stroke="none" points="-4,4 -4,-1131 1035.57,-1131 1035.57,4 -4,4"></polygon>
+<g id="clust1" class="cluster">
+<title>cluster_analysis_pipeline (Sequential Agent)</title>
+<path fill="#333537" stroke="#ffffff" d="M249.32,-152C249.32,-152 670.54,-152 670.54,-152 676.54,-152 682.54,-158 682.54,-164 682.54,-164 682.54,-1107 682.54,-1107 682.54,-1113 676.54,-1119 670.54,-1119 670.54,-1119 249.32,-1119 249.32,-1119 243.32,-1119 237.32,-1113 237.32,-1107 237.32,-1107 237.32,-164 237.32,-164 237.32,-158 243.32,-152 249.32,-152"></path>
+<text xml:space="preserve" text-anchor="middle" x="459.93" y="-1102.4" font-family="Times,serif" font-size="14.00" fill="#cccccc">analysis_pipeline (Sequential Agent)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_robust_data_scout (Loop Agent)</title>
+<path fill="#333537" stroke="#ffffff" d="M268.05,-160C268.05,-160 662.54,-160 662.54,-160 668.54,-160 674.54,-166 674.54,-172 674.54,-172 674.54,-441 674.54,-441 674.54,-447 668.54,-453 662.54,-453 662.54,-453 268.05,-453 268.05,-453 262.05,-453 256.05,-447 256.05,-441 256.05,-441 256.05,-172 256.05,-172 256.05,-166 262.05,-160 268.05,-160"></path>
+<text xml:space="preserve" text-anchor="middle" x="465.3" y="-436.4" font-family="Times,serif" font-size="14.00" fill="#cccccc">robust_data_scout (Loop Agent)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_robust_news_analyst (Loop Agent)</title>
+<path fill="#333537" stroke="#ffffff" d="M257.32,-461C257.32,-461 658.79,-461 658.79,-461 664.79,-461 670.79,-467 670.79,-473 670.79,-473 670.79,-580 670.79,-580 670.79,-586 664.79,-592 658.79,-592 658.79,-592 257.32,-592 257.32,-592 251.32,-592 245.32,-586 245.32,-580 245.32,-580 245.32,-473 245.32,-473 245.32,-467 251.32,-461 257.32,-461"></path>
+<text xml:space="preserve" text-anchor="middle" x="458.06" y="-575.4" font-family="Times,serif" font-size="14.00" fill="#cccccc">robust_news_analyst (Loop Agent)</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_robust_quant (Loop Agent)</title>
+<path fill="#333537" stroke="#ffffff" d="M287.89,-600C287.89,-600 660.47,-600 660.47,-600 666.47,-600 672.47,-606 672.47,-612 672.47,-612 672.47,-827 672.47,-827 672.47,-833 666.47,-839 660.47,-839 660.47,-839 287.89,-839 287.89,-839 281.89,-839 275.89,-833 275.89,-827 275.89,-827 275.89,-612 275.89,-612 275.89,-606 281.89,-600 287.89,-600"></path>
+<text xml:space="preserve" text-anchor="middle" x="474.18" y="-822.4" font-family="Times,serif" font-size="14.00" fill="#cccccc">robust_quant (Loop Agent)</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_robust_risk_officer (Loop Agent)</title>
+<path fill="#333537" stroke="#ffffff" d="M264.3,-847C264.3,-847 641.05,-847 641.05,-847 647.05,-847 653.05,-853 653.05,-859 653.05,-859 653.05,-1074 653.05,-1074 653.05,-1080 647.05,-1086 641.05,-1086 641.05,-1086 264.3,-1086 264.3,-1086 258.3,-1086 252.3,-1080 252.3,-1074 252.3,-1074 252.3,-859 252.3,-859 252.3,-853 258.3,-847 264.3,-847"></path>
+<text xml:space="preserve" text-anchor="middle" x="452.67" y="-1069.4" font-family="Times,serif" font-size="14.00" fill="#cccccc">robust_risk_officer (Loop Agent)</text>
+</g>
+<!-- investment_advisor -->
+<g id="node1" class="node">
+<title>investment_advisor</title>
+<ellipse fill="#0f5223" stroke="#0f5223" cx="98.74" cy="-72" rx="98.74" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="98.74" y="-67.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 investment_advisor</text>
+</g>
+<!-- robust_data_scout -->
+<g id="node2" class="node">
+<title>robust_data_scout</title>
+<ellipse fill="none" stroke="black" cx="328.46" cy="-126" rx="81.3" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-121.8" font-family="Times,serif" font-size="14.00">robust_data_scout</text>
+</g>
+<!-- investment_advisor&#45;&gt;robust_data_scout -->
+<g id="edge1" class="edge">
+<title>investment_advisor-&gt;robust_data_scout</title>
+<path fill="none" stroke="#cccccc" d="M160.47,-86.4C191.34,-93.72 228.94,-102.64 260.64,-110.16"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="259.58,-113.5 270.11,-112.4 261.19,-106.69 259.58,-113.5"></polygon>
+</g>
+<!-- portfolio_manager -->
+<g id="node26" class="node">
+<title>portfolio_manager</title>
+<ellipse fill="none" stroke="#cccccc" cx="328.46" cy="-72" rx="94.97" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-67.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 portfolio_manager</text>
+</g>
+<!-- investment_advisor&#45;&gt;portfolio_manager -->
+<g id="edge28" class="edge">
+<title>investment_advisor-&gt;portfolio_manager</title>
+<path fill="none" stroke="#cccccc" d="M197.97,-72C209.64,-72 221.54,-72 233.16,-72"></path>
+</g>
+<!-- save_investment_report -->
+<g id="node27" class="node">
+<title>save_investment_report</title>
+<path fill="none" stroke="#cccccc" d="M400.08,-36C400.08,-36 256.84,-36 256.84,-36 250.84,-36 244.84,-30 244.84,-24 244.84,-24 244.84,-12 244.84,-12 244.84,-6 250.84,0 256.84,0 256.84,0 400.08,0 400.08,0 406.08,0 412.08,-6 412.08,-12 412.08,-12 412.08,-24 412.08,-24 412.08,-30 406.08,-36 400.08,-36"></path>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-13.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 save_investment_report</text>
+</g>
+<!-- investment_advisor&#45;&gt;save_investment_report -->
+<g id="edge29" class="edge">
+<title>investment_advisor-&gt;save_investment_report</title>
+<path fill="none" stroke="#cccccc" d="M160.47,-57.6C187.87,-51.1 220.57,-43.35 249.74,-36.43"></path>
+</g>
+<!-- robust_news_analyst -->
+<g id="node3" class="node">
+<title>robust_news_analyst</title>
+<ellipse fill="none" stroke="black" cx="562.99" cy="-126" rx="92.04" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-121.8" font-family="Times,serif" font-size="14.00">robust_news_analyst</text>
+</g>
+<!-- robust_data_scout&#45;&gt;robust_news_analyst -->
+<g id="edge2" class="edge">
+<title>robust_data_scout-&gt;robust_news_analyst</title>
+<path fill="none" stroke="#cccccc" d="M410.13,-126C426.01,-126 442.87,-126 459.36,-126"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="459.19,-129.5 469.19,-126 459.19,-122.5 459.19,-129.5"></polygon>
+</g>
+<!-- robust_quant -->
+<g id="node4" class="node">
+<title>robust_quant</title>
+<ellipse fill="none" stroke="black" cx="764" cy="-126" rx="61.46" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="764" y="-121.8" font-family="Times,serif" font-size="14.00">robust_quant</text>
+</g>
+<!-- robust_news_analyst&#45;&gt;robust_quant -->
+<g id="edge3" class="edge">
+<title>robust_news_analyst-&gt;robust_quant</title>
+<path fill="none" stroke="#cccccc" d="M655.34,-126C667.22,-126 679.25,-126 690.76,-126"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="690.55,-129.5 700.55,-126 690.55,-122.5 690.55,-129.5"></polygon>
+</g>
+<!-- robust_risk_officer -->
+<g id="node5" class="node">
+<title>robust_risk_officer</title>
+<ellipse fill="none" stroke="black" cx="946.52" cy="-126" rx="85.05" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="946.52" y="-121.8" font-family="Times,serif" font-size="14.00">robust_risk_officer</text>
+</g>
+<!-- robust_quant&#45;&gt;robust_risk_officer -->
+<g id="edge4" class="edge">
+<title>robust_quant-&gt;robust_risk_officer</title>
+<path fill="none" stroke="#cccccc" d="M825.87,-126C833.59,-126 841.63,-126 849.74,-126"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="849.69,-129.5 859.69,-126 849.69,-122.5 849.69,-129.5"></polygon>
+</g>
+<!-- data_scout -->
+<g id="node6" class="node">
+<title>data_scout</title>
+<ellipse fill="none" stroke="#cccccc" cx="328.46" cy="-294" rx="64.4" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-289.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 data_scout</text>
+</g>
+<!-- data_scout_validator -->
+<g id="node7" class="node">
+<title>data_scout_validator</title>
+<ellipse fill="none" stroke="#cccccc" cx="562.99" cy="-186" rx="103.56" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-181.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 data_scout_validator</text>
+</g>
+<!-- data_scout&#45;&gt;data_scout_validator -->
+<g id="edge5" class="edge">
+<title>data_scout-&gt;data_scout_validator</title>
+<path fill="none" stroke="#cccccc" d="M345.01,-276.31C368.57,-255.66 415.24,-223.07 459.43,-204 462.19,-202.81 465.01,-201.66 467.88,-200.56"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="468.78,-203.95 477,-197.27 466.41,-197.37 468.78,-203.95"></polygon>
+</g>
+<!-- get_stock_data -->
+<g id="node8" class="node">
+<title>get_stock_data</title>
+<path fill="none" stroke="#cccccc" d="M609.72,-258C609.72,-258 516.25,-258 516.25,-258 510.25,-258 504.25,-252 504.25,-246 504.25,-246 504.25,-234 504.25,-234 504.25,-228 510.25,-222 516.25,-222 516.25,-222 609.72,-222 609.72,-222 615.72,-222 621.72,-228 621.72,-234 621.72,-234 621.72,-246 621.72,-246 621.72,-252 615.72,-258 609.72,-258"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-235.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_stock_data</text>
+</g>
+<!-- data_scout&#45;&gt;get_stock_data -->
+<g id="edge7" class="edge">
+<title>data_scout-&gt;get_stock_data</title>
+<path fill="none" stroke="#cccccc" d="M379.05,-282.48C415.6,-273.99 465.42,-262.42 503.84,-253.5"></path>
+</g>
+<!-- get_company_info -->
+<g id="node9" class="node">
+<title>get_company_info</title>
+<path fill="none" stroke="#cccccc" d="M620.22,-312C620.22,-312 505.75,-312 505.75,-312 499.75,-312 493.75,-306 493.75,-300 493.75,-300 493.75,-288 493.75,-288 493.75,-282 499.75,-276 505.75,-276 505.75,-276 620.22,-276 620.22,-276 626.22,-276 632.22,-282 632.22,-288 632.22,-288 632.22,-300 632.22,-300 632.22,-306 626.22,-312 620.22,-312"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-289.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_company_info</text>
+</g>
+<!-- data_scout&#45;&gt;get_company_info -->
+<g id="edge8" class="edge">
+<title>data_scout-&gt;get_company_info</title>
+<path fill="none" stroke="#cccccc" d="M393.3,-294C424.36,-294 461.73,-294 493.39,-294"></path>
+</g>
+<!-- get_financial_statements -->
+<g id="node10" class="node">
+<title>get_financial_statements</title>
+<path fill="none" stroke="#cccccc" d="M637.32,-366C637.32,-366 488.65,-366 488.65,-366 482.65,-366 476.65,-360 476.65,-354 476.65,-354 476.65,-342 476.65,-342 476.65,-336 482.65,-330 488.65,-330 488.65,-330 637.32,-330 637.32,-330 643.32,-330 649.32,-336 649.32,-342 649.32,-342 649.32,-354 649.32,-354 649.32,-360 643.32,-366 637.32,-366"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-343.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_financial_statements</text>
+</g>
+<!-- data_scout&#45;&gt;get_financial_statements -->
+<g id="edge9" class="edge">
+<title>data_scout-&gt;get_financial_statements</title>
+<path fill="none" stroke="#cccccc" d="M379.05,-305.52C409.2,-312.52 448.37,-321.62 482.73,-329.6"></path>
+</g>
+<!-- get_earnings_history -->
+<g id="node11" class="node">
+<title>get_earnings_history</title>
+<path fill="none" stroke="#cccccc" d="M626.45,-420C626.45,-420 499.52,-420 499.52,-420 493.52,-420 487.52,-414 487.52,-408 487.52,-408 487.52,-396 487.52,-396 487.52,-390 493.52,-384 499.52,-384 499.52,-384 626.45,-384 626.45,-384 632.45,-384 638.45,-390 638.45,-396 638.45,-396 638.45,-408 638.45,-408 638.45,-414 632.45,-420 626.45,-420"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-397.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_earnings_history</text>
+</g>
+<!-- data_scout&#45;&gt;get_earnings_history -->
+<g id="edge10" class="edge">
+<title>data_scout-&gt;get_earnings_history</title>
+<path fill="none" stroke="#cccccc" d="M352.24,-311.17C377.31,-329.34 419.39,-357.72 459.43,-375 468.22,-378.79 477.67,-382.16 487.15,-385.12"></path>
+</g>
+<!-- data_scout_validator&#45;&gt;data_scout -->
+<g id="edge6" class="edge">
+<title>data_scout_validator-&gt;data_scout</title>
+<path fill="none" stroke="#cccccc" d="M518.61,-202.65C499.97,-207.75 478.19,-213.9 459.43,-222 427.86,-235.62 395.01,-256.16 370.24,-271.98"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="368.63,-268.85 362.1,-277.19 372.41,-274.75 368.63,-268.85"></polygon>
+</g>
+<!-- news_analyst -->
+<g id="node12" class="node">
+<title>news_analyst</title>
+<ellipse fill="none" stroke="#cccccc" cx="328.46" cy="-514" rx="75.14" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-509.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 news_analyst</text>
+</g>
+<!-- sentiment_validator -->
+<g id="node13" class="node">
+<title>sentiment_validator</title>
+<ellipse fill="none" stroke="#cccccc" cx="562.99" cy="-487" rx="99.81" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-482.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 sentiment_validator</text>
+</g>
+<!-- news_analyst&#45;&gt;sentiment_validator -->
+<g id="edge11" class="edge">
+<title>news_analyst-&gt;sentiment_validator</title>
+<path fill="none" stroke="#cccccc" d="M384.86,-501.72C405.85,-498.6 430.52,-495.44 454.68,-492.73"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="455.04,-496.21 464.6,-491.64 454.27,-489.25 455.04,-496.21"></polygon>
+</g>
+<!-- google_search -->
+<g id="node14" class="node">
+<title>google_search</title>
+<path fill="none" stroke="#cccccc" d="M608.16,-559C608.16,-559 517.81,-559 517.81,-559 511.81,-559 505.81,-553 505.81,-547 505.81,-547 505.81,-535 505.81,-535 505.81,-529 511.81,-523 517.81,-523 517.81,-523 608.16,-523 608.16,-523 614.16,-523 620.16,-529 620.16,-535 620.16,-535 620.16,-547 620.16,-547 620.16,-553 614.16,-559 608.16,-559"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-536.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 google_search</text>
+</g>
+<!-- news_analyst&#45;&gt;google_search -->
+<g id="edge13" class="edge">
+<title>news_analyst-&gt;google_search</title>
+<path fill="none" stroke="#cccccc" d="M396.71,-521.81C431.18,-525.81 472.69,-530.63 505.49,-534.44"></path>
+</g>
+<!-- sentiment_validator&#45;&gt;news_analyst -->
+<g id="edge12" class="edge">
+<title>sentiment_validator-&gt;news_analyst</title>
+<path fill="none" stroke="#cccccc" d="M496.54,-500.74C471.16,-504.34 441.75,-507.88 414.75,-510.63"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="414.46,-507.14 404.86,-511.61 415.15,-514.11 414.46,-507.14"></polygon>
+</g>
+<!-- quant -->
+<g id="node15" class="node">
+<title>quant</title>
+<ellipse fill="none" stroke="#cccccc" cx="328.46" cy="-653" rx="44.56" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-648.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 quant</text>
+</g>
+<!-- technical_validator -->
+<g id="node16" class="node">
+<title>technical_validator</title>
+<ellipse fill="none" stroke="#cccccc" cx="562.99" cy="-626" rx="97.11" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-621.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 technical_validator</text>
+</g>
+<!-- quant&#45;&gt;technical_validator -->
+<g id="edge14" class="edge">
+<title>quant-&gt;technical_validator</title>
+<path fill="none" stroke="#cccccc" d="M367.07,-643.5C391.57,-639.44 424.82,-635.04 456.93,-631.48"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="457.15,-634.97 466.71,-630.41 456.39,-628.01 457.15,-634.97"></polygon>
+</g>
+<!-- calculate_technical_indicators -->
+<g id="node17" class="node">
+<title>calculate_technical_indicators</title>
+<path fill="none" stroke="#cccccc" d="M652.47,-698C652.47,-698 473.5,-698 473.5,-698 467.5,-698 461.5,-692 461.5,-686 461.5,-686 461.5,-674 461.5,-674 461.5,-668 467.5,-662 473.5,-662 473.5,-662 652.47,-662 652.47,-662 658.47,-662 664.47,-668 664.47,-674 664.47,-674 664.47,-686 664.47,-686 664.47,-692 658.47,-698 652.47,-698"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-675.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 calculate_technical_indicators</text>
+</g>
+<!-- quant&#45;&gt;calculate_technical_indicators -->
+<g id="edge16" class="edge">
+<title>quant-&gt;calculate_technical_indicators</title>
+<path fill="none" stroke="#cccccc" d="M371.84,-657.92C396.99,-660.84 430.01,-664.68 461.47,-668.33"></path>
+</g>
+<!-- detect_chart_patterns -->
+<g id="node18" class="node">
+<title>detect_chart_patterns</title>
+<path fill="none" stroke="#cccccc" d="M627.59,-752C627.59,-752 498.38,-752 498.38,-752 492.38,-752 486.38,-746 486.38,-740 486.38,-740 486.38,-728 486.38,-728 486.38,-722 492.38,-716 498.38,-716 498.38,-716 627.59,-716 627.59,-716 633.59,-716 639.59,-722 639.59,-728 639.59,-728 639.59,-740 639.59,-740 639.59,-746 633.59,-752 627.59,-752"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-729.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 detect_chart_patterns</text>
+</g>
+<!-- quant&#45;&gt;detect_chart_patterns -->
+<g id="edge17" class="edge">
+<title>quant-&gt;detect_chart_patterns</title>
+<path fill="none" stroke="#cccccc" d="M358.96,-666.61C385.02,-678.31 424.24,-695.12 459.43,-707 468.33,-710 477.75,-712.88 487.13,-715.57"></path>
+</g>
+<!-- get_support_resistance_levels -->
+<g id="node19" class="node">
+<title>get_support_resistance_levels</title>
+<path fill="none" stroke="#cccccc" d="M651.71,-806C651.71,-806 474.26,-806 474.26,-806 468.26,-806 462.26,-800 462.26,-794 462.26,-794 462.26,-782 462.26,-782 462.26,-776 468.26,-770 474.26,-770 474.26,-770 651.71,-770 651.71,-770 657.71,-770 663.71,-776 663.71,-782 663.71,-782 663.71,-794 663.71,-794 663.71,-800 657.71,-806 651.71,-806"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-783.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_support_resistance_levels</text>
+</g>
+<!-- quant&#45;&gt;get_support_resistance_levels -->
+<g id="edge18" class="edge">
+<title>quant-&gt;get_support_resistance_levels</title>
+<path fill="none" stroke="#cccccc" d="M344.99,-669.91C367.8,-693.74 412.74,-736.97 459.43,-761 465.65,-764.2 472.28,-767.05 479.07,-769.57"></path>
+</g>
+<!-- technical_validator&#45;&gt;quant -->
+<g id="edge15" class="edge">
+<title>technical_validator-&gt;quant</title>
+<path fill="none" stroke="#cccccc" d="M497.5,-639.6C462.02,-644.65 418.44,-649.62 384.56,-652.44"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="384.67,-648.92 374.98,-653.19 385.22,-655.9 384.67,-648.92"></polygon>
+</g>
+<!-- risk_officer -->
+<g id="node20" class="node">
+<title>risk_officer</title>
+<ellipse fill="none" stroke="#cccccc" cx="328.46" cy="-900" rx="68.15" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="328.46" y="-895.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 risk_officer</text>
+</g>
+<!-- risk_validator -->
+<g id="node21" class="node">
+<title>risk_validator</title>
+<ellipse fill="none" stroke="#cccccc" cx="562.99" cy="-873" rx="76.74" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-868.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 risk_validator</text>
+</g>
+<!-- risk_officer&#45;&gt;risk_validator -->
+<g id="edge19" class="edge">
+<title>risk_officer-&gt;risk_validator</title>
+<path fill="none" stroke="#cccccc" d="M381.35,-888.24C408.89,-884.07 443.46,-879.78 474.97,-876.55"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="475.31,-880.03 484.91,-875.56 474.62,-873.07 475.31,-880.03"></polygon>
+</g>
+<!-- calculate_risk_metrics -->
+<g id="node22" class="node">
+<title>calculate_risk_metrics</title>
+<path fill="none" stroke="#cccccc" d="M630.71,-945C630.71,-945 495.26,-945 495.26,-945 489.26,-945 483.26,-939 483.26,-933 483.26,-933 483.26,-921 483.26,-921 483.26,-915 489.26,-909 495.26,-909 495.26,-909 630.71,-909 630.71,-909 636.71,-909 642.71,-915 642.71,-921 642.71,-921 642.71,-933 642.71,-933 642.71,-939 636.71,-945 630.71,-945"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-922.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 calculate_risk_metrics</text>
+</g>
+<!-- risk_officer&#45;&gt;calculate_risk_metrics -->
+<g id="edge21" class="edge">
+<title>risk_officer-&gt;calculate_risk_metrics</title>
+<path fill="none" stroke="#cccccc" d="M391.46,-907.2C419.58,-910.46 453.16,-914.36 483.05,-917.83"></path>
+</g>
+<!-- check_risk_guardrails -->
+<g id="node23" class="node">
+<title>check_risk_guardrails</title>
+<path fill="none" stroke="#cccccc" d="M629.55,-999C629.55,-999 496.42,-999 496.42,-999 490.42,-999 484.42,-993 484.42,-987 484.42,-987 484.42,-975 484.42,-975 484.42,-969 490.42,-963 496.42,-963 496.42,-963 629.55,-963 629.55,-963 635.55,-963 641.55,-969 641.55,-975 641.55,-975 641.55,-987 641.55,-987 641.55,-993 635.55,-999 629.55,-999"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-976.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 check_risk_guardrails</text>
+</g>
+<!-- risk_officer&#45;&gt;check_risk_guardrails -->
+<g id="edge22" class="edge">
+<title>risk_officer-&gt;check_risk_guardrails</title>
+<path fill="none" stroke="#cccccc" d="M363.72,-915.74C389.65,-927.28 426.32,-942.82 459.43,-954 468.33,-957 477.75,-959.88 487.13,-962.57"></path>
+</g>
+<!-- calculate_position_size -->
+<g id="node24" class="node">
+<title>calculate_position_size</title>
+<path fill="none" stroke="#cccccc" d="M633.05,-1053C633.05,-1053 492.92,-1053 492.92,-1053 486.92,-1053 480.92,-1047 480.92,-1041 480.92,-1041 480.92,-1029 480.92,-1029 480.92,-1023 486.92,-1017 492.92,-1017 492.92,-1017 633.05,-1017 633.05,-1017 639.05,-1017 645.05,-1023 645.05,-1029 645.05,-1029 645.05,-1041 645.05,-1041 645.05,-1047 639.05,-1053 633.05,-1053"></path>
+<text xml:space="preserve" text-anchor="middle" x="562.99" y="-1030.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 calculate_position_size</text>
+</g>
+<!-- risk_officer&#45;&gt;calculate_position_size -->
+<g id="edge23" class="edge">
+<title>risk_officer-&gt;calculate_position_size</title>
+<path fill="none" stroke="#cccccc" d="M345.76,-917.72C368.8,-941.7 413.26,-984.23 459.43,-1008 466.14,-1011.45 473.33,-1014.5 480.68,-1017.17"></path>
+</g>
+<!-- risk_validator&#45;&gt;risk_officer -->
+<g id="edge20" class="edge">
+<title>risk_validator-&gt;risk_officer</title>
+<path fill="none" stroke="#cccccc" d="M505.87,-885.39C476.48,-889.74 440.02,-894.16 407.88,-897.32"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="407.84,-893.8 398.22,-898.23 408.51,-900.77 407.84,-893.8"></polygon>
+</g>
+<!-- analysis_pipeline -->
+<g id="node25" class="node">
+<title>analysis_pipeline</title>
+<ellipse fill="none" stroke="black" cx="98.74" cy="-597" rx="78.08" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="98.74" y="-592.8" font-family="Times,serif" font-size="14.00">analysis_pipeline</text>
+</g>
+<!-- analysis_pipeline&#45;&gt;data_scout -->
+<g id="edge24" class="edge">
+<title>analysis_pipeline-&gt;data_scout</title>
+<path fill="none" stroke="#cccccc" d="M113.3,-578.95C151.75,-527.8 261.6,-381.63 307.22,-320.93"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="309.85,-323.26 313.06,-313.16 304.25,-319.05 309.85,-323.26"></polygon>
+</g>
+<!-- analysis_pipeline&#45;&gt;news_analyst -->
+<g id="edge25" class="edge">
+<title>analysis_pipeline-&gt;news_analyst</title>
+<path fill="none" stroke="#cccccc" d="M142.04,-581.58C179.62,-567.88 234.7,-547.81 275.06,-533.1"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="276.15,-536.43 284.35,-529.71 273.75,-529.85 276.15,-536.43"></polygon>
+</g>
+<!-- analysis_pipeline&#45;&gt;quant -->
+<g id="edge26" class="edge">
+<title>analysis_pipeline-&gt;quant</title>
+<path fill="none" stroke="#cccccc" d="M153.42,-610.2C191.43,-619.55 242,-631.99 278.83,-641.04"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="277.77,-644.39 288.32,-643.38 279.45,-637.59 277.77,-644.39"></polygon>
+</g>
+<!-- analysis_pipeline&#45;&gt;risk_officer -->
+<g id="edge27" class="edge">
+<title>analysis_pipeline-&gt;risk_officer</title>
+<path fill="none" stroke="#cccccc" d="M105.92,-615.41C121.4,-659.3 165.54,-771.77 233.48,-843 247.22,-857.41 265.38,-869.54 282.06,-878.86"></path>
+<polygon fill="#cccccc" stroke="#cccccc" points="280.4,-881.94 290.87,-883.58 283.71,-875.77 280.4,-881.94"></polygon>
+</g>
+</g>
+</svg>
