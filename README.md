@@ -56,8 +56,7 @@ The system uses a **"Committee of Experts"** architecture with five specialized 
 - **Core LLM**: Google Gemini 1.5 Pro (via Vertex AI)
 - **Orchestration**: LangGraph (Google Agent patterns)
 - **Data Sources**: Yahoo Finance, Google Search, AlphaVantage
-- **Backend**: Python, FastAPI
-- **Frontend**: Streamlit
+- **Backend**: Python
 
 ## 🛠️ Installation
 
@@ -98,11 +97,6 @@ cp .env.example .env
 adk web
 ```
 
-
-### Run FastAPI Server
-```bash
-uvicorn app.api:app --reload --port 8000
-```
 
 ### Run Analysis for a Stock
 ```python
@@ -151,9 +145,6 @@ ai_investment/
 │   │   ├── risk_officer.py
 │   │   └── portfolio_manager.py
 │   └── validation/           # Output validators
-├── app/                      # Web applications
-│   ├── api.py               # FastAPI backend
-│   └── streamlit_app.py     # Streamlit frontend
 ├── tests/                   # Test suite
 │   ├── test_agent.py
 │   └── backtest.py
